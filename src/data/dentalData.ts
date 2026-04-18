@@ -1,0 +1,155 @@
+export const revenueData = [
+  { month: 0, revenue: 42000, target: 40000, patients: 38 },
+  { month: 1, revenue: 38500, target: 40000, patients: 34 },
+  { month: 2, revenue: 51000, target: 45000, patients: 47 },
+  { month: 3, revenue: 47200, target: 45000, patients: 42 },
+  { month: 4, revenue: 53800, target: 48000, patients: 51 },
+  { month: 5, revenue: 49600, target: 48000, patients: 46 },
+  { month: 6, revenue: 44300, target: 48000, patients: 40 },
+  { month: 7, revenue: 39800, target: 48000, patients: 35 },
+  { month: 8, revenue: 57200, target: 52000, patients: 54 },
+  { month: 9, revenue: 61400, target: 52000, patients: 58 },
+  { month: 10, revenue: 58900, target: 55000, patients: 55 },
+  { month: 11, revenue: 63100, target: 55000, patients: 60 },
+];
+
+export const treatmentsData = [
+  { nameKey: "detartrage", value: 38, color: "#06b6d4" },
+  { nameKey: "blanchiment", value: 22, color: "#8b5cf6" },
+  { nameKey: "implants", value: 15, color: "#f59e0b" },
+  { nameKey: "orthodontie", value: 12, color: "#10b981" },
+  { nameKey: "extraction", value: 8, color: "#ef4444" },
+  { nameKey: "devitalisation", value: 5, color: "#94a3b8" },
+];
+
+export const todayAppointments = [
+  {
+    id: 1,
+    patient: "Fatima Zahra El Idrissi",
+    time: "09:00",
+    duration: 60,
+    treatmentKey: "detartrage",
+    doctor: "Dr. Benali",
+    status: "confirmed",
+    avatar: "FZ",
+    room: "1",
+    phone: "+212 6 12 34 56 78",
+  },
+  {
+    id: 2,
+    patient: "Youssef Amrani",
+    time: "09:45",
+    duration: 45,
+    treatmentKey: "orthodontie",
+    doctor: "Dr. Chakir",
+    status: "in-progress",
+    avatar: "YA",
+    room: "2",
+    phone: "+212 6 98 76 54 32",
+  },
+  {
+    id: 3,
+    patient: "Samira Ouali",
+    time: "10:30",
+    duration: 90,
+    treatmentKey: "implants",
+    doctor: "Dr. Benali",
+    status: "waiting",
+    avatar: "SO",
+    room: "1",
+    phone: "+212 6 55 44 33 22",
+  },
+  {
+    id: 4,
+    patient: "Khalid Bennani",
+    time: "11:00",
+    duration: 30,
+    treatmentKey: "extraction",
+    doctor: "Dr. Radi",
+    status: "confirmed",
+    avatar: "KB",
+    room: "3",
+    phone: "+212 6 77 88 99 00",
+  },
+  {
+    id: 5,
+    patient: "Nadia Tazi",
+    time: "14:00",
+    duration: 60,
+    treatmentKey: "blanchiment",
+    doctor: "Dr. Chakir",
+    status: "confirmed",
+    avatar: "NT",
+    room: "2",
+    phone: "+212 6 11 22 33 44",
+  },
+  {
+    id: 6,
+    patient: "Hassan Berrada",
+    time: "15:00",
+    duration: 45,
+    treatmentKey: "devitalisation",
+    doctor: "Dr. Radi",
+    status: "cancelled",
+    avatar: "HB",
+    room: "3",
+    phone: "+212 6 66 55 44 33",
+  },
+  {
+    id: 7,
+    patient: "Laila Moussaoui",
+    time: "16:00",
+    duration: 60,
+    treatmentKey: "implants",
+    doctor: "Dr. Benali",
+    status: "confirmed",
+    avatar: "LM",
+    room: "1",
+    phone: "+212 6 44 33 22 11",
+  },
+];
+
+export const topPatients = [
+  { id: 1, name: "Fatima Zahra El Idrissi", visits: 24, totalSpent: 18400, lastVisitKey: "today", status: "VIP", avatar: "FZ", treatmentKey: "orthodontie" },
+  { id: 2, name: "Omar Kettani", visits: 18, totalSpent: 14200, lastVisitKey: "3days", status: "VIP", avatar: "OK", treatmentKey: "implants" },
+  { id: 3, name: "Zineb Hajji", visits: 15, totalSpent: 9800, lastVisitKey: "1week", status: "Regular", avatar: "ZH", treatmentKey: "blanchiment" },
+  { id: 4, name: "Rachid Alaoui", visits: 12, totalSpent: 7500, lastVisitKey: "2weeks", status: "Regular", avatar: "RA", treatmentKey: "detartrage" },
+  { id: 5, name: "Houda Benkirane", visits: 9, totalSpent: 5200, lastVisitKey: "1month", status: "New", avatar: "HB", treatmentKey: "devitalisation" },
+];
+
+export const doctors = [
+  { name: "Dr. Benali", specialtyKey: "surgeon", patients: 12, rating: 4.9, avatar: "DB", color: "bg-cyan-500", appointments: 5 },
+  { name: "Dr. Chakir", specialtyKey: "ortho", patients: 8, rating: 4.8, avatar: "DC", color: "bg-violet-500", appointments: 4 },
+  { name: "Dr. Radi", specialtyKey: "implanto", patients: 10, rating: 4.7, avatar: "DR", color: "bg-emerald-500", appointments: 3 },
+];
+
+export const recentActivity = [
+  { id: 1, type: "appointment", messageKey: "act1", time: "5min", icon: "appointment" },
+  { id: 2, type: "payment", messageKey: "act2", time: "18min", icon: "payment" },
+  { id: 3, type: "patient", messageKey: "act3", time: "32min", icon: "patient" },
+  { id: 4, type: "alert", messageKey: "act4", time: "45min", icon: "alert" },
+  { id: 5, type: "treatment", messageKey: "act5", time: "1h", icon: "tooth" },
+  { id: 6, type: "payment", messageKey: "act6", time: "2h", icon: "payment" },
+];
+
+export const weeklySlots = [
+  { slots: 8, booked: 7 },
+  { slots: 8, booked: 6 },
+  { slots: 10, booked: 9 },
+  { slots: 8, booked: 8 },
+  { slots: 6, booked: 5 },
+  { slots: 4, booked: 4 },
+];
+
+export const allPatients = [
+  { id: 1, name: "Fatima Zahra El Idrissi", phone: "+212 6 12 34 56 78", age: 34, treatmentKey: "orthodontie", lastVisitKey: "today", status: "VIP", avatar: "FZ", totalSpent: 18400, visits: 24 },
+  { id: 2, name: "Youssef Amrani", phone: "+212 6 98 76 54 32", age: 28, treatmentKey: "orthodontie", lastVisitKey: "today", status: "Regular", avatar: "YA", totalSpent: 8200, visits: 12 },
+  { id: 3, name: "Samira Ouali", phone: "+212 6 55 44 33 22", age: 45, treatmentKey: "implants", lastVisitKey: "today", status: "VIP", avatar: "SO", totalSpent: 22000, visits: 18 },
+  { id: 4, name: "Khalid Bennani", phone: "+212 6 77 88 99 00", age: 52, treatmentKey: "extraction", lastVisitKey: "today", status: "Regular", avatar: "KB", totalSpent: 4500, visits: 7 },
+  { id: 5, name: "Nadia Tazi", phone: "+212 6 11 22 33 44", age: 31, treatmentKey: "blanchiment", lastVisitKey: "today", status: "New", avatar: "NT", totalSpent: 2400, visits: 3 },
+  { id: 6, name: "Omar Kettani", phone: "+212 6 44 11 22 33", age: 40, treatmentKey: "implants", lastVisitKey: "3days", status: "VIP", avatar: "OK", totalSpent: 14200, visits: 18 },
+  { id: 7, name: "Zineb Hajji", phone: "+212 6 55 66 77 88", age: 27, treatmentKey: "blanchiment", lastVisitKey: "1week", status: "Regular", avatar: "ZH", totalSpent: 9800, visits: 15 },
+  { id: 8, name: "Rachid Alaoui", phone: "+212 6 99 00 11 22", age: 38, treatmentKey: "detartrage", lastVisitKey: "2weeks", status: "Regular", avatar: "RA", totalSpent: 7500, visits: 12 },
+  { id: 9, name: "Houda Benkirane", phone: "+212 6 33 44 55 66", age: 23, treatmentKey: "devitalisation", lastVisitKey: "1month", status: "New", avatar: "HB", totalSpent: 5200, visits: 9 },
+  { id: 10, name: "Laila Moussaoui", phone: "+212 6 77 88 99 11", age: 36, treatmentKey: "implants", lastVisitKey: "today", status: "Regular", avatar: "LM", totalSpent: 11000, visits: 14 },
+];
